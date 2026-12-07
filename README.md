@@ -1,6 +1,6 @@
 # OCR Screen Capture
 
-A Windows Python utility that lets you start a screen OCR capture with `Ctrl + Shift + X`, draw a freehand outline around text, and copy recognized text to the clipboard.
+A Windows Python utility that lets you start a screen OCR capture with `Ctrl + Shift + X` or `Ctrl + Shift + Z`, draw a freehand outline around text, and copy recognized text to the clipboard.
 
 ## Updated selection controls
 
@@ -49,7 +49,7 @@ If Tesseract is installed elsewhere, update `pytesseract.pytesseract.tesseract_c
 python main.py
 ```
 
-Then press `Ctrl + Shift + X` to start selecting text.
+Then press `Ctrl + Shift + X` or `Ctrl + Shift + Z` to start selecting text.
 
 ## Notes
 
