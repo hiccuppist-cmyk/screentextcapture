@@ -41,6 +41,9 @@ def capture_region_quadrilateral(region):
         "height": bottom - top
     }
 
+    if monitor["width"] <= 0 or monitor["height"] <= 0:
+        return None
+
     with mss.mss() as screenshot:
         captured = screenshot.grab(monitor)
 

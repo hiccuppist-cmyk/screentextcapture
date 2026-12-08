@@ -116,6 +116,11 @@ class SelectionWindow:
 
 ### Antony + 
 class SelectionWindow_quadrilateral:
+    """Full-screen freehand selector.
+
+    Hold the left mouse button and draw around the text. Press Escape or
+    right-click to cancel the selection.
+    """
 
     def __init__(self):
         self.root = tk.Tk()
